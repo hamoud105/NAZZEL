@@ -76,7 +76,7 @@ class MainActivity : Activity() {
         address = EditText(this).apply {
             hint = "الصق الرابط أو ابحث هنا"
             textSize = 14f
-            singleLine = true
+            maxLines = 1
             setTextColor(white)
             setHintTextColor(muted)
             setPadding(14, 4, 14, 4)
